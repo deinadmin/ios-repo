@@ -1,9 +1,9 @@
 {
- "name": "Apps",
+ "name": "designedByCarl",
  "identifier": "io.github.deinadmin.ios-repo",
- "developerName": "",
- "subtitle": "",
+ "developerName": "Carl Steen",
+ "subtitle": "A collection of my iOS Apps.",
  "description": "",
  "website": "",
- "tintColor": ""
+ "tintColor": "#2A72FF"
 }
