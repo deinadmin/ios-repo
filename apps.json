@@ -3,6 +3,35 @@
  "identifier": "io.github.deinadmin.ios-repo",
  "subtitle": "A collection of my iOS Apps.",
  "tintColor": "#2A72FF",
- "apps": [],
+ "apps": [
+  {
+   "bundleIdentifier": "local.sign.ios",
+   "iconURL": "https://deinadmin.github.io/ios-repo/apps/local.sign.ios/icon.png?v=13ce1092",
+   "version": "1.0",
+   "versionDate": "2026-12-31T02:09:36Z",
+   "versionDescription": "Initial release",
+   "downloadURL": "https://github.com/deinadmin/ios-repo/releases/download/local.sign.ios-Sign-1.0-2612310255/Sign-1.0-2612310255.ipa",
+   "size": 17368010,
+   "versions": [
+    {
+     "version": "1.0",
+     "buildVersion": "2612310255",
+     "date": "2026-12-31T02:09:36Z",
+     "localizedDescription": "Initial release",
+     "size": 17368010,
+     "minOSVersion": "16.0",
+     "downloadURL": "https://github.com/deinadmin/ios-repo/releases/download/local.sign.ios-Sign-1.0-2612310255/Sign-1.0-2612310255.ipa"
+    }
+   ],
+   "name": "Sign",
+   "developerName": "Carl Steen",
+   "appPermissions": {
+    "privacy": {
+     "NSCameraUsageDescription": "Sign scans the code on your Mac to pair with it.",
+     "NSLocalNetworkUsageDescription": "Sign looks for the connection that paired computers use, to install apps on this device itself."
+    }
+   }
+  }
+ ],
  "news": []
 }

@@ -1,0 +1,10 @@
+{
+ "name": "Sign",
+ "developerName": "Carl Steen",
+ "appPermissions": {
+  "privacy": {
+   "NSCameraUsageDescription": "Sign scans the code on your Mac to pair with it.",
+   "NSLocalNetworkUsageDescription": "Sign looks for the connection that paired computers use, to install apps on this device itself."
+  }
+ }
+}
